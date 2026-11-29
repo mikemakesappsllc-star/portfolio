@@ -370,3 +370,27 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 
 /* a low-resolution source shown small so it stays crisp enough */
 .dev-row .dev-small img { height: clamp(150px, 15vw, 230px) !important; }
+
+/* merge: round 1 and round 2 rows converge on the final design */
+.blk-merge { margin: 0; background: var(--paper-2); border-radius: 6px; padding: clamp(24px, 4vw, 56px) clamp(20px, 4vw, 56px) clamp(48px, 5vw, 72px); }
+.mg { --h: clamp(150px, 17vw, 250px); --g: calc(var(--h) * 0.2); display: grid; grid-template-columns: auto minmax(48px, 1fr) auto; align-items: center; column-gap: 12px; max-width: 1080px; margin: 0 auto; }
+.mg-rows { display: grid; grid-template-rows: var(--h) var(--h); row-gap: var(--g); }
+.mg-row, .mg-final { position: relative; }
+.mg-img img { display: block; height: var(--h); width: auto; filter: drop-shadow(0 14px 22px rgba(0, 0, 0, 0.16)); }
+.mg-final .mg-img img { height: calc(var(--h) * 2 + var(--g)); }
+.mg-cap { position: absolute; left: 0; right: 0; top: calc(100% + 10px); text-align: center; font: 500 0.66rem/1.3 var(--mono); letter-spacing: 0.1em; text-transform: uppercase; color: var(--ink-3); white-space: nowrap; }
+.mg-pick { color: var(--brass-ink); } .mg-pick::before { content: "● "; color: var(--brass); }
+.mg-lines { width: 100%; height: calc(var(--h) * 2 + var(--g)); overflow: visible; }
+.mg-lines path { fill: none; stroke: var(--brass); stroke-width: 2; vector-effect: non-scaling-stroke; }
+.mg-lines circle { fill: var(--brass); }
+.mg-join { display: none; }
+@media (max-width: 760px) {
+  .mg { --h: auto; grid-template-columns: 1fr; row-gap: 36px; justify-items: center; }
+  .mg-rows { grid-template-rows: auto auto; row-gap: 44px; }
+  .mg-img img, .mg-final .mg-img img { height: auto; width: 100%; max-width: 340px; }
+  .mg-final .mg-img img { max-width: 200px; }
+  .mg-lines { display: none; }
+  .mg-cap { position: static; display: block; white-space: normal; margin-top: 12px; }
+  .mg-join { display: block; font: 500 0.66rem/1.3 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; color: var(--brass-ink); margin-top: 8px; }
+  .mg-join::after { content: " ↓"; }
+}
