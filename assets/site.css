@@ -395,3 +395,4 @@ a:hover > .arrow { transform: translate(3px, -3px); }
   .mg-join::after { content: " ↓"; }
 }
 .mg-sub { display: block; margin-top: 6px; font: italic 400 0.88rem/1.35 var(--serif); letter-spacing: 0; text-transform: none; color: var(--ink-2); white-space: normal; }
+.dev-sub { margin-top: -6px; font: italic 400 0.88rem/1.35 var(--serif); color: var(--ink-2); text-align: center; max-width: 40ch; white-space: nowrap; }
