@@ -367,3 +367,6 @@ a:hover > .arrow { transform: translate(3px, -3px); }
   .span a:last-child .yr { text-align: right; }
 }
 @media (prefers-color-scheme: dark) { :root { --band: #1d2126; } }
+
+/* a low-resolution source shown small so it stays crisp enough */
+.dev-row .dev-small img { height: clamp(150px, 15vw, 230px) !important; }
