@@ -243,7 +243,7 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 .study > .eyebrow, .study > h1, .study > .lede { max-width: 760px; }
 .study h1 { font: 760 clamp(3.2rem, 9vw, 7.4rem)/0.88 var(--display); font-variation-settings: "opsz" 96; letter-spacing: -0.052em; margin: 18px 0 26px; margin-left: -0.04em; }
 .study .lede { font: italic 400 clamp(1.35rem, 2.5vw, 1.8rem)/1.32 var(--serif); color: var(--ink-2); max-width: 34ch; }
-.prose { margin-top: clamp(40px, 6vw, 72px); display: grid; gap: 1.15em; font-size: 1.15rem; line-height: 1.68; }
+.prose { margin-top: clamp(40px, 6vw, 72px); display: grid; grid-template-columns: minmax(0, 1fr); gap: 1.15em; font-size: 1.15rem; line-height: 1.68; }
 .prose > * { width: 100%; max-width: 680px; margin-left: auto; margin-right: auto; }
 .prose > .blk { max-width: none; margin-top: 1.6em; margin-bottom: 1.6em; }
 .prose > h2 { font: 680 clamp(1.7rem, 3vw, 2.3rem)/1.05 var(--display); letter-spacing: -0.03em; margin-top: 1.6em; }
@@ -406,7 +406,8 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 .blk-video .vid { background: var(--band); border-radius: 6px; padding: clamp(16px, 3.5vw, 48px); }
 .blk-video video { display: block; width: 100%; height: auto; border-radius: 3px; box-shadow: 0 24px 48px rgba(0, 0, 0, 0.3); background: #000; }
 .blk-video figcaption, .blk-wide figcaption { font: 400 0.75rem/1.5 var(--mono); color: var(--ink-3); margin-top: 12px; }
-.blk-wide { margin: 0; display: grid; gap: clamp(28px, 4vw, 48px); }
+.blk-wide { margin: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: clamp(28px, 4vw, 48px); }
+.blk-wide .wide-item, .prose > * { min-width: 0; } /* wide maps scroll inside their frame instead of widening the page on phones */
 .blk-wide .wide-scroll { overflow-x: auto; border: 1px solid var(--rule); border-radius: 4px; background: #fff; }
 .blk-wide .wide-scroll img { display: block; width: 100%; min-width: 900px; height: auto; }
 .blk-grid ul { list-style: none; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); border-top: 1px solid var(--rule); border-left: 1px solid var(--rule); }
@@ -468,3 +469,4 @@ a:hover > .arrow { transform: translate(3px, -3px); }
   .features.lead .feature .feature-text { grid-template-columns: 1fr; }
   .features.lead .feature :is(.eyebrow, .title, .teaser, .foot) { grid-area: auto; }
 }
+.span { overflow-x: clip; } /* hover labels on the career bar must not widen the page on phones */
