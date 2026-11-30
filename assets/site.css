@@ -428,3 +428,5 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 .cover.img-fill .cover-era { display: none; }
 .cover.img-fill .cover-img { object-position: center; }
 .cover.img-fill::before { content: ""; position: absolute; inset: 0; z-index: 2; box-shadow: inset 0 0 0 1px var(--rule); border-radius: inherit; pointer-events: none; }
+.split-img.split-bleed { padding-bottom: 0; place-items: end center; overflow: hidden; }
+.split-img.split-bleed img { max-height: 520px; }
