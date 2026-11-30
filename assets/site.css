@@ -425,3 +425,5 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 .cover.img-fill .cover-img, .cover.img-fill .cover-img { inset: 0; top: 0; left: 0; translate: none; width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; object-position: 60% 30%; filter: none; }
 .feature > a:hover .cover.img-fill .cover-img { transform: scale(1.02); }
 .cover.img-fill .cover-era { color: rgba(255, 255, 255, 0.85); }
+.cover.img-fill .cover-era { display: none; }
+.cover.img-fill .cover-img { object-position: center; }
