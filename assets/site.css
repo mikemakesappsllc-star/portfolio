@@ -430,3 +430,5 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 .blk-hero.hero-wide img { max-width: 1060px; }
 .cover.img-max .cover-img { top: 7%; bottom: auto; left: 50%; translate: -50% 0; width: 97%; height: auto; max-width: none; max-height: none; object-fit: contain; }
 .cover.img-max .cover-era { display: none; }
+.cover.img-center .cover-img { top: 54%; bottom: auto; left: 50%; translate: -50% -50%; width: 90%; height: auto; max-width: none; max-height: 82%; object-fit: contain; }
+.feature > a:hover .cover.img-center .cover-img { transform: translateY(-1.5%); }
