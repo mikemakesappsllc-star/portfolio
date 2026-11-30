@@ -327,8 +327,11 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 .split-text { grid-column: 8 / -1; display: grid; gap: 1em; }
 @media (max-width: 860px) { .split-img, .split-text { grid-column: 1 / -1; } }
 
-.back { margin-top: 96px; font: 500 0.72rem/1 var(--mono); letter-spacing: 0.12em; text-transform: uppercase; max-width: 680px; margin-left: auto; margin-right: auto; }
-.back a { text-decoration: none; color: var(--brass-ink); }
+.back { margin: clamp(72px, 10vw, 120px) 0 0; }
+.back a { display: flex; align-items: center; gap: 18px; min-height: 88px; padding: 22px 0; border-top: 1px solid var(--ink); border-bottom: 1px solid var(--rule); text-decoration: none; color: var(--ink); font: 680 clamp(1.5rem, 3.4vw, 2.4rem)/1 var(--display); letter-spacing: -0.03em; }
+.back a .arrow { color: var(--brass-ink); transition: transform 0.35s var(--ease); }
+.back a:hover .arrow, .back a:focus-visible .arrow { transform: translateX(-6px); }
+.back a:hover .back-l { color: var(--brass-ink); }
 
 /* ---------- locked gate ---------- */
 .gate { max-width: 600px; padding: clamp(72px, 14vw, 176px) 0 40px; display: grid; gap: 20px; }
