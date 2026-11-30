@@ -420,3 +420,8 @@ a:hover > .arrow { transform: translate(3px, -3px); }
 .prose > h4 { font: 660 clamp(1.25rem, 2vw, 1.5rem)/1.15 var(--display); letter-spacing: -0.02em; text-transform: none; color: var(--ink); margin: 1.8em auto 0; padding-top: 1.1em; border-top: 1px solid var(--rule); }
 .cover.img-wide .cover-img { top: auto; bottom: -3%; height: auto; width: 88%; max-width: none; max-height: 88%; object-fit: contain; object-position: center bottom; }
 @media (max-width: 860px) { .cover.img-wide .cover-img { top: auto; } }
+.blk-hero.hero-bleed { padding: 0; display: block; }
+.blk-hero.hero-bleed img { max-width: none; width: 100%; filter: none; }
+.cover.img-fill .cover-img, .cover.img-fill .cover-img { inset: 0; top: 0; left: 0; translate: none; width: 100%; height: 100%; max-width: none; max-height: none; object-fit: cover; object-position: 60% 30%; filter: none; }
+.feature > a:hover .cover.img-fill .cover-img { transform: scale(1.02); }
+.cover.img-fill .cover-era { color: rgba(255, 255, 255, 0.85); }
